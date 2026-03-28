@@ -77,3 +77,19 @@ npm run dev
 2. Check `dungeon-login-design.jsx` for UI patterns and component structure
 3. AI prompts are defined in architecture.jsx's SECTIONS data — update them to refine AI behavior
 4. Combat formulas are in the CombatSection — balance adjustments go there
+
+## Directory Structure
+- prototype
+  - All prototyping work should be done under this directory
+
+## Development Preferences
+- General development
+  - Modularize the development as much as possible to keep core concepts in their own module
+  - Ensure new functions are created for core functionality.  Do not group multiple functionalities into the same function.
+  - Make the code human readable.
+- When requested to prototype
+  - You can be creative and create all the changes you feel you need to create the prototype
+- When requested to make a change
+  - Make **small, incremental changes** for specific requests
+  - Avoid large refactors unless explicitly asked by the user
+  - Focus on targeted fixes rather than comprehensive restructuring
